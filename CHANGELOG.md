@@ -1,10 +1,12 @@
-First alpha on Fabric with ReplayMod
+First alpha on Fabric with Flashback and Distant Horizon
 ## Updated ##
 
+- Distant Horizons: 3.3.4 -> 3.4.0 (2026-12-06)
 - Iris Shaders: 1.11.7+26.3-fabric -> 1.12.3+26.3-fabric (2026-12-06)
 - AsyncParticles: 26.3.2.1 -> 26.3.2.3 [beta] (2026-11-23)
 - BadOptimizations: 2.4.1 -> 3.0.1 (2026-11-28)
 - Config Manager: 1.1.3 -> 1.1.6 (2026-11-26)
+- Flashback: 0.43.6 -> 0.50.0 (2026-11-28)
 - No Chat Reports: Fabric-26.3-v2.21.0 -> Fabric-MC26.3-v2.21.3 (2026-11-20)
 - ScalableLux: 0.3.0-alpha.0.6+26.3 -> 0.3.0-alpha.0.7+26.3 [alpha] (2026-11-27)
 - Better Block Entities: 1.4.0+mc26.3 -> 1.4.1+mc26.3 (2026-11-07)
@@ -30,8 +32,9 @@ First alpha on Fabric with ReplayMod
 - Fabric Loader 0.20.1
 
 ## Edited ##
+- Distant Horizon config (Distant Generation Plan -> Surface only, for better performance)
 - Options.txt (GUI Scale: 2 -> Auto)
-- Options.txt (Fullscreen Mode -> Exclusive)
+- Fullscreen Mode -> Borderless (for compatible with Distant Horizon)
 
 - Options.txt (regenerated from 5023 template for Vulkan support; all settings preserved)
 ## Temporarily removed ##
