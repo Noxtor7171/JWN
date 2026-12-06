@@ -1,6 +1,7 @@
-First alpha on Fabric with ReplayMod
+First alpha on Fabric with ReplayMod and Distant Horizon
 ## Updated ##
 
+- Distant Horizons: 3.3.4 -> 3.4.0 (2026-12-06)
 - Iris Shaders: 1.11.7+26.3-fabric -> 1.12.3+26.3-fabric (2026-12-06)
 - AsyncParticles: 26.3.2.1 -> 26.3.2.3 [beta] (2026-11-23)
 - BadOptimizations: 2.4.1 -> 3.0.1 (2026-11-28)
@@ -30,8 +31,9 @@ First alpha on Fabric with ReplayMod
 - Fabric Loader 0.20.1
 
 ## Edited ##
+- Distant Horizon config (Distant Generation Plan -> Surface only, for better performance)
 - Options.txt (GUI Scale: 2 -> Auto)
-- Options.txt (Fullscreen Mode -> Exclusive)
+- Fullscreen Mode -> Borderless (for compatible with Distant Horizon)
 
 - Options.txt (regenerated from 5023 template for Vulkan support; all settings preserved)
 ## Temporarily removed ##
