@@ -1,6 +1,6 @@
 #
-### 📻 Noticed board ###
-26.3_0.0.71.0 is available for Distant Horizons and regular Fabric version. New Flashback and ReplayMod version!!! Voxy versions will release later. Have fun)
+### 📻Noticed board ###
+26.3_0.0.71.0 is present (Voxy versions will release very soon). Have fun).
 
 P.S: 1.20.1_0.0.60.0 is available too.
 
